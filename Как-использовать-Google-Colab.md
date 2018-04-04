@@ -3,6 +3,8 @@
 3) выбрать Runtime->Change runtime type->GPU
 4) открываете свой https://drive.google.com
 5) в строке на странице colab вставляете код и запускаете. Выполняете все инструкции, которые будут прописаны.
+
+`
 !apt-get install -y -qq software-properties-common python-software-properties module-init-tools
 !add-apt-repository -y ppa:alessandro-strada/ppa 2>&1 > /dev/null
 !apt-get update -qq 2>&1 > /dev/null
@@ -23,5 +25,7 @@ vcode = getpass.getpass()
 !ls My_Drive/
 # Create a file in Drive.
 !echo "This newly created file will appear in your Drive file list." > My_Drive/created.txt
+
+`
 
 6) готово
