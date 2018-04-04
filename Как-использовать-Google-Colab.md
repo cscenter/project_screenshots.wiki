@@ -13,10 +13,13 @@
 `from oauth2client.client import GoogleCredentials`  
 `creds = GoogleCredentials.get_application_default()`  
 `import getpass`  
+
 `!google-drive-ocamlfuse -headless -id={creds.client_id} -secret={creds.client_secret} < /dev/null 2>&1 | grep URL`  
 
 `vcode = getpass.getpass()`  
+
 `!echo {vcode} | google-drive-ocamlfuse -headless -id={creds.client_id} -secret={creds.client_secret}`  
+
 `!mkdir -p My_Drive`  
 `!google-drive-ocamlfuse My_Drive`  
 `!ls My_Drive/`  
